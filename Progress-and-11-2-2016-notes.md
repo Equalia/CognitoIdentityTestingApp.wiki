@@ -6,6 +6,18 @@
 
 
 ##Things to do
-Store user preferences ' into Cognito
+* Store the following user preferences `ForceSumThreshold`, `ColorThemeName`, `HoverBoardColorTheme` `HoverBoardName`, `UserSpeedLimit`, `HoverBoardLocked`, `HoverBoardSoundTheme`, `HoverBoardDisplayOption`, `HoverBoardSecurityCode`, `ForceSumThreshold`, `DisplayOptionName`, and `SoundThemeName` into Cognito's user pool.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
