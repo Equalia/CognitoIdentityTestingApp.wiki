@@ -4,6 +4,12 @@
 * We have a Federated identity pool `HoverboardUsers`. This handles unauthenticated users and authenticated users from Facebook, Twitter, etc..
 * An app that can sign up user via email/phone, stores users into `HoverboardUsers` user pool and identity pool. 
 
+##Users Story
+* Sign up owner (Cognito AWS)
+* Sign in into to app
+* User gets access to S3/DynamoDB, where `Metrics` are stored.
+* Search for `Anomolies` such as `Average speed`, `Power`, `Curent`, `Weight` etc...
+* Store user preferences such as `Device Name`, `Device Color`, etc...
 
 ##Things to do
 * Store the following user preferences `ForceSumThreshold`, `ColorThemeName`, `HoverBoardColorTheme` `HoverBoardName`, `UserSpeedLimit`, `HoverBoardLocked`, `HoverBoardSoundTheme`, `HoverBoardDisplayOption`, `HoverBoardSecurityCode`, `ForceSumThreshold`, `DisplayOptionName`, and `SoundThemeName` into Cognito's user pool.
