@@ -20,7 +20,7 @@
 
 * S3 vs DynamoDB
 
-*User Preferences associated with Cognito
+* User Preferences associated with Cognito
 
 * Role IAM setup S3/DynamoDB
 
