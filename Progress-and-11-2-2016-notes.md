@@ -11,10 +11,12 @@
 * Sign in into to app
 * User gets access to S3/DynamoDB, where `Metrics` are stored.
 * Search for `Anomalies` such as `Average speed`, `Power`, `Curent`, `Weight` etc...
-* Store user preferences such as `Device Name`, `Device Color`, etc...
+* Store user preferences such as `Device Name`, `Device Color`, etc... into Cognito.
 
-##Things to do
+##Things to do (near term)
 * Store the following user preferences `ForceSumThreshold`, `ColorThemeName`, `HoverBoardColorTheme` `HoverBoardName`, `UserSpeedLimit`, `HoverBoardLocked`, `HoverBoardSoundTheme`, `HoverBoardDisplayOption`, `HoverBoardSecurityCode`, `ForceSumThreshold`, `DisplayOptionName`, and `SoundThemeName` into Cognito's user pool.
+
+* Setup API Gateway and S3/DynamoDB to handle generated object somewhat similar to what we expect from the Hoverboard
 
 
 
