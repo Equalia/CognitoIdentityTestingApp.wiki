@@ -16,7 +16,7 @@
 ##Things to do (near term)
 * Store the following user preferences `ForceSumThreshold`, `ColorThemeName`, `HoverBoardColorTheme` `HoverBoardName`, `UserSpeedLimit`, `HoverBoardLocked`, `HoverBoardSoundTheme`, `HoverBoardDisplayOption`, `HoverBoardSecurityCode`, `ForceSumThreshold`, `DisplayOptionName`, and `SoundThemeName` into Cognito's user pool.
 
-* Setup API Gateway and S3/DynamoDB to handle generated object somewhat similar to what we expect from the Hoverboard. Set up the following 4 functions `SaveTurnsStata(Turn Stats)`, `InitHoverboard(Hoverboard config)`, `TamperCheck(Components)`, and `TripReport(Trip Stats)` in API Gateway
+* Setup API Gateway and S3/DynamoDB to handle generated object somewhat similar to what we expect from the Hoverboard. Set up the following 4 functions `SaveTurnsStats(Turn Stats)`, `InitHoverboard(Hoverboard config)`, `TamperCheck(Components)`, and `TripReport(Trip Stats)` in API Gateway
 
 * S3 vs DynamoDB
 
