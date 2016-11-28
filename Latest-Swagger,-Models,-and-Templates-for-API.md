@@ -1084,7 +1084,123 @@ definitions:
 }
 ```
 
+##Templates 
+
+####createitemindynamo
+```json
+#set($inputRoot = $input.path('$'))
+{
+    "operation": "create",
+    
+    "payload": {
+        "Item": {
+                "UUID": "$context.authorizer.claims.sub",
+                "EMAIL": "$context.authorizer.claims.email",
+                "inithoverbord": "$inputRoot.inithoverbord",
+                "saveturnsstats": "$inputRoot.saveturnsstats",
+                "tampercheck": "$inputRoot.tampercheck",
+                "tripreport": "$inputRoot.tripreport"
+              
+                }
+                },
+                
+    "tableName" : "Hoverboard_Data"
+            
+            
+}
+```
 
 
+####inithoverboard
+```json
+#set($inputRoot = $input.path('$'))
+{
+    "operation": "update",
+    
+    "payload": {
+        "Key": { 
+                "UUID": "$context.authorizer.claims.sub",
+                "EMAIL": "$context.authorizer.claims.email"
+            },
+        
+        "UpdateExpression": "SET inithoverbord = :inithoverboard_data",
+        "ExpressionAttributeValues": {
+          ":inithoverboard_data": "$inputRoot.inithoverbord"
+      }
+       
+},
+                
+    "tableName" : "Hoverboard_Data"
+            
+            
+}
+```
 
+####saveturnsstats
+```json
+#set($inputRoot = $input.path('$'))
+{
+    "operation": "update",
+    
+    "payload": {
+        "Key": { 
+                "UUID": "$context.authorizer.claims.sub",
+                "EMAIL": "$context.authorizer.claims.email"
+            },
+        
+        "UpdateExpression": "SET saveturnsstats = :saveturnsstats_data",
+        "ExpressionAttributeValues": {
+          ":saveturnsstats_data": "$inputRoot.saveturnsstats"
+      }
+},
+                
+    "tableName" : "Hoverboard_Data"
+            
+}
+```
 
+####tampercheck
+```json
+#set($inputRoot = $input.path('$'))
+{
+    "operation": "update",
+    
+    "payload": {
+        "Key": { 
+                "UUID": "$context.authorizer.claims.sub",
+                "EMAIL": "$context.authorizer.claims.email"
+            },
+        
+        "UpdateExpression": "SET tampercheck = :tampercheck_data",
+        "ExpressionAttributeValues": {
+          ":tampercheck_data": "$inputRoot.tampercheck"
+      }
+},
+                
+    "tableName" : "Hoverboard_Data"
+            
+}
+```
+
+####tripreport
+```json
+#set($inputRoot = $input.path('$'))
+{
+    "operation": "update",
+    
+    "payload": {
+        "Key": { 
+                "UUID": "$context.authorizer.claims.sub",
+                "EMAIL": "$context.authorizer.claims.email"
+            },
+        
+        "UpdateExpression": "SET tripreport = :tripreport_data",
+        "ExpressionAttributeValues": {
+          ":tripreport_data": "$inputRoot.tripreport"
+      }
+},
+                
+    "tableName" : "Hoverboard_Data"
+            
+}
+```
