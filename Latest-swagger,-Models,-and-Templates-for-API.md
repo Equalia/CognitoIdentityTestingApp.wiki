@@ -837,5 +837,254 @@ definitions:
     title: TamperCheck
 ```
 
+##Input Models
+
+####CreateItem
+```json
+{
+  
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "CreateItem",
+  "type": "object",
+       "properties": {
+           "inithoverboard": {
+               "type": "object",
+                "properties": { 
+            "HoverBoardNumber":{ "type": "integer" },
+            "HoverBoardOwner": { "type": "integer" },
+            "ThetaOffset": { "type": "integer" },
+            "CurrentLimit": { "type": "integer" },
+            "CellNumberInSeries": { "type": "integer" },
+            "CellVoltageMinimum": { "type": "integer" },
+            "CellVoltageNominal": { "type": "integer" },
+            "CellVoltageMaximum": { "type": "integer" },
+            "BatteryCapacityLeft": { "type": "integer" },
+            "BatteryCapacityRight": { "type": "integer" },
+            "ChargerVoltageSetpoint": { "type": "integer" },
+            "ChargerCurrentSetpoint": { "type": "integer" }
+               }
+           },
+           
+           "saveturnsstats": {
+               "type": "object",
+                "properties": { 
+                    "HoverBoardSpeed" : { "type": "integer" },
+                    "HoverBoardVoltage" : { "type": "integer" },
+                    "HoverBoardCurrent" : { "type": "integer" },
+                    "GroundAngleMeasured" : { "type": "integer" }
+                }
+           },
+           
+           "tampercheck": {
+               "type": "object",
+                "properties": { 
+                    "McdBoardPresent" : { "type": "integer" },
+                    "BmsBoardPresent" : { "type": "integer" },
+                    "UserBoardPresentLeft" : { "type": "integer" },
+                    "UserBoardPresentRight" : { "type": "integer" },
+                    "BmpsBoardPresentLeft" : { "type": "integer" },
+                    "BmpsBoardPresentRight" : { "type": "integer" }
+                }
+           },
+           
+           "tripreport": {
+               "type": "object",
+                "properties": { 
+                    "AmpHoursPerMile" : { "type": "integer" },
+                        "TripMilesTraveled" : { "type": "integer" },
+                        "TripAmpHoursUsed" : { "type": "integer" },
+                        "HoverBoardRangeMiles" : { "type": "integer" },
+                        "HoverBoardPower" : { "type": "integer" },
+                        "MotorPower" : { "type": "integer" },
+                        "MotorCurrent" : { "type": "integer" },
+                        "GPSLocation" : { "type": "integer" },
+                        "Altimeter" : { "type": "integer" },
+                        "GyroSensorX" : { "type": "integer" },
+                        "GyroSensorY" : { "type": "integer" },
+                        "SonarSensorLeft" : { "type": "integer" },
+                        "SonarSensorRight" : { "type": "integer" },
+                        "HoverBoardMaximumTemperature" : { "type": "integer" },
+                        "MotorTemperature" : { "type": "integer" },
+                        "McdTemperature" : { "type": "integer" },
+                        "UserBoardTemperature" : { "type": "integer" },
+                        "HeadLightTemperature" : { "type": "integer" },
+                        "UserBoardTemperatureLeft" : { "type": "integer" },
+                        "UserBoardTemperatureRight" : { "type": "integer" },
+                        "HeadLightTemperatureLeft" : { "type": "integer" },
+                        "HeadLightTemperatureRight" : { "type": "integer" },
+                        "ForceSensorOne" : { "type": "integer" },
+                        "ForceSensorTwo" : { "type": "integer" },
+                        "ForceSensorThree" : { "type": "integer" },
+                        "ForceSensorFour" : { "type": "integer" },
+                        "ForceSensorSum" : { "type": "integer" },
+                        "PlugVoltageActual" : { "type": "integer" },
+                        "PlugCurrentActual" : { "type": "integer" },
+                        "BatteryVoltageActual" : { "type": "integer" },
+                        "BatteryCurrentActual" : { "type": "integer" },
+                        "CellVoltageLeft" : { "type": "integer" },
+                        "CellTemperatureLeft" : { "type": "integer" },
+                        "BatteryTemperatureLeft" : { "type": "integer" },
+                        "BatteryVoltageLeft" : { "type": "integer" },
+                        "BatteryCurrentLeft" : { "type": "integer" },
+                        "BatteryAmpHoursLeft" : { "type": "integer" },
+                        "CellVoltageRight" : { "type": "integer" },
+                        "CellBalancerRight" : { "type": "integer" },
+                        "CellTemperatureRight" : { "type": "integer" },
+                        "BatteryTemperatureRight" : { "type": "integer" },
+                        "BatteryVoltageRight" : { "type": "integer" },
+                        "BatteryCurrentRight" : { "type": "integer" },
+                        "BatteryAmpHoursRight" : { "type": "integer" }
+                }
+           }
+           
+           
+    },
+  
+
+    "required": ["HoverBoardNumber", "HoverBoardOwner", "ThetaOffset", "CurrentLimit", "CellNumberInSeries", "CellVoltageMinimum", "CellVoltageNominal", "CellVoltageMaximum", "BatteryCapacityLeft", "BatteryCapacityRight", "ChargerVoltageSetpoint", "ChargerCurrentSetpoint", "HoverBoardSpeed", "HoverBoardVoltage", "HoverBoardCurrent", "GroundAngleMeasured", "McdBoardPresent","BmsBoardPresent",  "UserBoardPresentLeft", "UserBoardPresentRight", "BmpsBoardPresentLeft", "BmpsBoardPresentRight",  "AmpHoursPerMile", "TripMilesTraveled", "TripAmpHoursUsed", "HoverBoardRangeMiles", "HoverBoardPower", "MotorPower", "MotorCurrent", "GPSLocation", "Altimeter", "GyroSensorX", "GyroSensorY", "SonarSensorLeft", "SonarSensorRight", "HoverBoardMaximumTemperature", "MotorTemperature","McdTemperature", "UserBoardTemperature", "HeadLightTemperature", "UserBoardTemperatureLeft", "UserBoardTemperatureRight", "HeadLightTemperatureLeft", "HeadLightTemperatureRight", "ForceSensorOne","ForceSensorTwo", "ForceSensorThree", "ForceSensorFour", "ForceSensorSum", "PlugVoltageActual", "PlugCurrentActual", "BatteryVoltageActual", "BatteryCurrentActual", "CellVoltageLeft","CellTemperatureLeft", "BatteryTemperatureLeft", "BatteryVoltageLeft", "BatteryCurrentLeft", "BatteryAmpHoursLeft", "CellVoltageRight", "CellBalancerRight", "CellTemperatureRight","BatteryTemperatureRight", "BatteryVoltageRight", "BatteryCurrentRight", "BatteryAmpHoursRight" ]
+}
+```
+
+####InitHoverboard
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "InitHoverboard",
+  "type": "object",
+       "properties": {
+            "HoverBoardNumber":{ "type": "integer" },
+            "HoverBoardOwner": { "type": "integer" },
+            "ThetaOffset": { "type": "integer" },
+            "CurrentLimit": { "type": "integer" },
+            "CellNumberInSeries": { "type": "integer" },
+            "CellVoltageMinimum": { "type": "integer" },
+            "CellVoltageNominal": { "type": "integer" },
+            "CellVoltageMaximum": { "type": "integer" },
+            "BatteryCapacityLeft": { "type": "integer" },
+            "BatteryCapacityRight": { "type": "integer" },
+            "ChargerVoltageSetpoint": { "type": "integer" },
+            "ChargerCurrentSetpoint": { "type": "integer" }
+    },
+  
+
+    "required": ["HoverBoardNumber", "HoverBoardOwner", "ThetaOffset", "CurrentLimit", "CellNumberInSeries", "CellVoltageMinimum", "CellVoltageNominal", "CellVoltageMaximum", "BatteryCapacityLeft", "BatteryCapacityRight", "ChargerVoltageSetpoint", "ChargerCurrentSetpoint"]
+}
+```
+
+####SveTurnsStats
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "SaveTurnsStats",
+  "type": "object",
+  "properties": {
+            "HoverBoardSpeed" : { "type": "integer" },
+            "HoverBoardVoltage" : { "type": "integer" },
+            "HoverBoardCurrent" : { "type": "integer" },
+            "GroundAngleMeasured" : { "type": "integer" }
+            },
+            
+            "required": ["HoverBoardSpeed", "HoverBoardVoltage", "HoverBoardCurrent", "GroundAngleMeasured"]
+}
+```
+
+####TamperCheck
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "TamperCheck",
+  "type": "object",
+  "properties": {
+            "McdBoardPresent" : { "type": "integer" },
+            "BmsBoardPresent" : { "type": "integer" },
+            "UserBoardPresentLeft" : { "type": "integer" },
+            "UserBoardPresentRight" : { "type": "integer" },
+            "BmpsBoardPresentLeft" : { "type": "integer" },
+            "BmpsBoardPresentRight" : { "type": "integer" }
+            },
+            
+            "required": ["McdBoardPresent", "BmsBoardPresent", "UserBoardPresentLeft", "UserBoardPresentRight", "BmpsBoardPresentLeft", "BmpsBoardPresentRight"]
+}
+```
+
+####TripReport
+```json 
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "TripReport",
+  "type": "object",
+  "properties": {
+ 
+            "AmpHoursPerMile" : { "type": "integer" },
+            "TripMilesTraveled" : { "type": "integer" },
+            "TripAmpHoursUsed" : { "type": "integer" },
+            "HoverBoardRangeMiles" : { "type": "integer" },
+            "HoverBoardPower" : { "type": "integer" },
+            "MotorPower" : { "type": "integer" },
+            "MotorCurrent" : { "type": "integer" },
+
+            "GPSLocation" : { "type": "integer" },
+            "Altimeter" : { "type": "integer" },
+            "GyroSensorX" : { "type": "integer" },
+            "GyroSensorY" : { "type": "integer" },
+            "SonarSensorLeft" : { "type": "integer" },
+            "SonarSensorRight" : { "type": "integer" },
+
+            "HoverBoardMaximumTemperature" : { "type": "integer" },
+            "MotorTemperature" : { "type": "integer" },
+            "McdTemperature" : { "type": "integer" },
+            "UserBoardTemperature" : { "type": "integer" },
+            "HeadLightTemperature" : { "type": "integer" },
+            "UserBoardTemperatureLeft" : { "type": "integer" },
+            "UserBoardTemperatureRight" : { "type": "integer" },
+            "HeadLightTemperatureLeft" : { "type": "integer" },
+            "HeadLightTemperatureRight" : { "type": "integer" },
+
+            "ForceSensorOne" : { "type": "integer" },
+            "ForceSensorTwo" : { "type": "integer" },
+            "ForceSensorThree" : { "type": "integer" },
+            "ForceSensorFour" : { "type": "integer" },
+            "ForceSensorSum" : { "type": "integer" },
+
+            "PlugVoltageActual" : { "type": "integer" },
+            "PlugCurrentActual" : { "type": "integer" },
+            "BatteryVoltageActual" : { "type": "integer" },
+            "BatteryCurrentActual" : { "type": "integer" },
+
+            "CellVoltageLeft" : { "type": "integer" },
+            "CellTemperatureLeft" : { "type": "integer" },
+            "BatteryTemperatureLeft" : { "type": "integer" },
+            "BatteryVoltageLeft" : { "type": "integer" },
+            "BatteryCurrentLeft" : { "type": "integer" },
+            "BatteryAmpHoursLeft" : { "type": "integer" },
+            
+            "CellVoltageRight" : { "type": "integer" },
+            "CellBalancerRight" : { "type": "integer" },
+            "CellTemperatureRight" : { "type": "integer" },
+            "BatteryTemperatureRight" : { "type": "integer" },
+            "BatteryVoltageRight" : { "type": "integer" },
+            "BatteryCurrentRight" : { "type": "integer" },
+            "BatteryAmpHoursRight" : { "type": "integer" }
+  },
+  
+  "required": ["AmpHoursPerMile", "TripMilesTraveled", "TripAmpHoursUsed", "HoverBoardRangeMiles", "HoverBoardPower", "MotorPower", "MotorCurrent", "GPSLocation", "Altimeter", "GyroSensorX", "GyroSensorY", "SonarSensorLeft", "SonarSensorRight", "HoverBoardMaximumTemperature", "MotorTemperature", "McdTemperature", "UserBoardTemperature", "HeadLightTemperature", "UserBoardTemperatureLeft", "UserBoardTemperatureRight", "HeadLightTemperatureLeft", "HeadLightTemperatureRight", "ForceSensorOne", "ForceSensorTwo", "ForceSensorThree", "ForceSensorFour", "ForceSensorSum", "PlugVoltageActual","PlugCurrentActual", "BatteryVoltageActual", "BatteryCurrentActual", "CellVoltageLeft", "CellTemperatureLeft", "BatteryTemperatureLeft", "BatteryVoltageLeft", "BatteryCurrentLeft", "BatteryAmpHoursLeft", "CellVoltageRight", "CellBalancerRight", "CellTemperatureRight", "BatteryTemperatureRight", "BatteryVoltageRight", "BatteryCurrentRight", "BatteryAmpHoursRight"]
+}
+```
+
+
+####Success
+```json 
+{
+  "$schema" : "http://json-schema.org/draft-04/schema#",
+  "title" : "Success Schema",
+  "type" : "object",
+  "properties" : {
+    "message" : { "type" : "string" }
+  }
+}
+```
+
+
+
 
 
